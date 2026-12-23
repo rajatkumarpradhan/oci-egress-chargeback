@@ -1,0 +1,6 @@
+{
+  "note": "Illustrative rates for the sample run, not a quoted OCI price list.",
+  "currency": "USD",
+  "per_gb": {"INTERNET": 0.0085, "PEERING": 0.0, "OCI_SERVICE": 0.0},
+  "oci_service_cidrs": ["130.35.0.0/16", "134.70.0.0/16"]
+}
